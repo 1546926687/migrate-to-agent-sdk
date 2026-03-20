@@ -1,5 +1,7 @@
 # migrate-to-agent-sdk
 
+[中文文档](./README_CN.md)
+
 A Claude Code skill that detects current AI SDK usage in your project and migrates it to the [Claude Agent SDK](https://docs.anthropic.com/en/docs/agent-sdk), enabling OAuth subscription-based authentication instead of API keys.
 
 ## Why?
